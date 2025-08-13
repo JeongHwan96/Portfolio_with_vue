@@ -1,0 +1,87 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+ 
+}
+
+.header-bar {
+  width: 65rem;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoWrap {
+  width: 15%;
+}
+
+.logoWrap > a {
+  display: flex;
+}
+
+.logoimg {
+  color: transparent;
+  height: 45px;
+  width: 45px;
+  border-radius: 999px;
+}
+
+.logoname {
+  padding: 8% 0 0 7%;
+  font-size: 1.3rem;
+  text-shadow: 0 1px 2px;
+}
+
+.left,
+.center,
+.right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left {
+  justify-content: flex-start;
+}
+
+.right {
+  justify-content: flex-end;
+}
+
+.mode-container {
+  display: flex;
+  gap: 12px;
+  border: 2px solid #ccc;
+  border-radius: 30px;
+  padding: 5px 10px;
+  background-color: #f9f9f9;
+}
+
+.theme-btn {
+  all: unset;
+  padding: 6px 16px;
+  font-weight: 500;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.theme-btn.light {
+  color: #555;
+}
+
+.theme-btn.dark {
+  color: #222;
+}
+
+.theme-btn.active {
+  background-color: #368d8d;
+  /* 네온블루 느낌 */
+  color: white;
+}

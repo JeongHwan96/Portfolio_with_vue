@@ -1,0 +1,40 @@
+.techstack-container {
+    width: 64rem;
+    margin: 3% auto;
+    border-top: 1px solid var(--text-color);
+    padding-top: 2rem;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    font-size: 1.8rem;
+    margin-bottom: 1.5rem;
+}
+
+.icon {
+    width: 48px;
+    margin-right: 1rem;
+}
+
+.tech-category {
+    margin-bottom: 2rem;
+}
+
+.tech-category h3 {
+    font-size: 1.4rem;
+    color: var(--accent-color);
+    margin-bottom: 0.8rem;
+}
+
+.tech-category ul {
+    padding-left: 1.5rem;
+    list-style-type: square;
+}
+
+.tech-category li {
+    margin-bottom: 0.8rem;
+    font-family: "intelone-mono-font-family-regular";
+    color: var(--text-color);
+    line-height: 1.6;
+}

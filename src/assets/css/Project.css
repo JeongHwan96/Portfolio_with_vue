@@ -1,0 +1,57 @@
+@media only screen and (min-width: 1024px) {
+  .introducemyproject {
+    padding-bottom: 3%;
+    border-bottom: 1px solid black;
+  }
+
+  .IntroducedarkActive {
+    border-bottom: 1px solid white;
+  }
+
+  .projectGroup {
+    display: flex;
+    gap: 5%;
+    margin: 5% 0;
+    justify-content: space-around;
+  }
+
+  .projectCard {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1;
+  }
+
+  .projectImage {
+    width: 80%;
+    max-height: 300px;
+    object-fit: contain;
+    cursor: pointer;
+    transition: box-shadow 0.3s;
+  }
+
+  .projectImage:hover {
+    box-shadow: 0 0 15px #00ffff;
+  }
+
+  .projectLabel {
+    margin-top: 10px;
+    padding: 10px 30px;
+    color: white;
+    background: linear-gradient(rgba(240, 210, 100, 1), rgba(229, 201, 96, 1));
+    border: 1px solid rgba(0, 0, 0, 0.21);
+    border-bottom: 4px solid rgba(0, 0, 0, 0.21);
+    border-radius: 4px;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.15);
+    font-family: "intelone-mono-font-family-regular";
+  }
+
+  .showModal {
+    display: block;
+  }
+
+  .noneModal {
+    display: none;
+  }
+}

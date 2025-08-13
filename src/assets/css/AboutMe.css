@@ -1,0 +1,168 @@
+@media only screen and (min-width: 1024px) {
+  .introduceMeWrap {
+    width: 64rem;
+    margin: 3% auto;
+  }
+
+  .introducemyself {
+    padding: 0 0 3% 0;
+    border-bottom: 1px solid var(--text-color);
+    /* 수정 */
+  }
+
+  .myimgWrap {
+    width: 64rem;
+    margin: 0 25%;
+  }
+
+  .introduceTextWrap {
+    width: 55rem;
+    margin: 0 25%;
+    border: 2px solid var(--text-color);
+    /* 수정 */
+    border-radius: 20px;
+  }
+
+  .darkActive .introduceTextWrap {
+    width: 55rem;
+    margin: 0 25%;
+    border: 2px solid #00ffff;
+    border-radius: 20px;
+
+    transition: box-shadow 0.3s ease-in-out, border 0.3s ease-in-out;
+  }
+
+  .Aboutitle {
+    margin: 4%;
+  }
+
+  intro-list {
+    list-style: none;
+    padding: 0;
+    margin: 2rem 0;
+  }
+
+  .intro-list li {
+    margin: 5% 5%;
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+  }
+
+  .intro-list i {
+    margin-right: 12px;
+    color: var(--accent-color);
+    /* 네온 블루로 설정 가능 */
+    font-size: 1.2rem;
+  }
+
+  .about_qna {
+    
+    text-decoration: underline;
+  }
+
+  .myimg {
+    width: 10rem;
+  }
+
+  .techstackWrap,
+  .careerWrap {
+    width: 64rem;
+    margin: 3% auto;
+    border-top: 1px solid var(--text-color);
+    /* 수정 */
+
+    .techicon,
+    .careericon {
+      width: 48px;
+    }
+
+    li {
+      font-family: "intelone-mono-font-family-regular";
+      list-style-type: square;
+      margin: 2% 4%;
+    }
+
+    .mindmap {
+      margin: 0 5% 0 0;
+
+      text-shadow: 0 1px 2px;
+    }
+
+  
+  }
+
+  .career-timeline {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    margin: 2rem;
+  }
+
+  .timeline-line {
+    position: absolute;
+    top: 0;
+    left: 20px;
+    width: 2px;
+    height: 100%;
+    background-color: var(--text-color);
+    opacity: 0.5;
+  }
+
+  .career-item {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+  }
+
+  .career-item.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .career-year-wrap {
+    display: flex;
+    align-items: center;
+    width: 180px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .career-dot {
+    width: 12px;
+    height: 12px;
+    background-color: var(--text-color);
+    border-radius: 50%;
+    margin-right: 10px;
+    z-index: 2;
+  }
+
+  .career-year {
+    font-weight: bold;
+    color: var(--text-color);
+  }
+
+  .career-desc {
+    flex: 1;
+    color: var(--text-color);
+  }
+
+  .career-desc h3 {
+    margin: 0 0 0.5rem 0;
+  }
+
+  .career-desc ul {
+    padding-left: 1.5rem;
+    margin: 0;
+  }
+
+  .career-desc ul li {
+    margin-bottom: 0.5rem;
+  }
+}

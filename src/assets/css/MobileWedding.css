@@ -1,0 +1,48 @@
+@media only screen and (min-width: 1024px) {
+  .WeddingnoneModal {
+    display: none;
+  }
+
+  .WeddingCheck {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 9999;
+  }
+
+  /* modal or popup */
+  .managermodal-container {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 550px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  /* Mobile Wedding Poster Image Section */
+
+  .Mobile_Wedding_Poster_ImageSection {
+    margin: 0 auto;
+  }
+
+  .Wedding_Poster_Wrap {
+    border: 1px solid;
+    border-radius: 10px;
+    width: 70%;
+    margin: 0 auto;
+    background-color: white;
+  }
+
+  .PosterImage {
+    width: 60%;
+    margin: 5% 0 5% 0;
+  }
+  /* Mobile Wedding Poster Image Section */
+}
