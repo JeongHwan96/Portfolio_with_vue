@@ -84,8 +84,10 @@
                 href="https://mwedding-invite.netlify.app"
                 target="_blank"
                 rel="noopener noreferrer"
-                >여기를 눌러주세요</a
-              ><br /><br />
+                class="link"
+                >여기</a
+              >
+              를 눌러주세요<br /><br />
               ※ 해당 페이지는 모바일 기준으로 제작 하여 모바일 해상도를 사용
               하는 것을 권장 합니다
             </li>
@@ -99,5 +101,5 @@
 <script lang="ts" src="./MobileWedding.ts"></script>
 
 <style>
-@import "../../../assets/css/MobileWedding.css";
+@import '../../../assets/css/MobileWedding.css';
 </style>

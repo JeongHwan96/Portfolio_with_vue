@@ -91,7 +91,7 @@
       </div>
 
       <!-- Lundry Crew Application Group -->
-      <div class="projectGroup">
+      <!-- <div class="projectGroup">
         <ProjectCard
           title="LundryCrew App 검증"
           :image="require('@/assets/img/EVW007SK_transparent.png')"
@@ -124,7 +124,7 @@
             :theme="theme"
           />
         </ProjectCard>
-      </div>
+      </div> -->
       <!-- EV Charger Project Group -->
       <div class="projectGroup">
         <ProjectCard
