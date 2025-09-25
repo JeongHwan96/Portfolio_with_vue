@@ -81,7 +81,7 @@
             <li class="MainTestItem_Description">
               좀 더 자세히 보고 싶으시면
               <a
-                href="https://mwedding-invite.netlify.app"
+                href="https://jeonghwan96.github.io/wedding-invite/"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="link"
